@@ -15,7 +15,9 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Build .nds file
-        run: make
+        run: |
+          cp /opt/devkitpro/examples/nds/hello_world/Makefile ./Makefile
+          make
 
       - name: Upload .nds ROM
         uses: actions/upload-artifact@v4
