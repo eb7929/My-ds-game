@@ -16,6 +16,7 @@ jobs:
 
       - name: Build .nds file
         run: |
+          rm -f Makefile
           cp /opt/devkitpro/examples/nds/hello_world/Makefile ./Makefile
           make
 
