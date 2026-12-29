@@ -4,8 +4,8 @@ SOURCES  := source
 INCLUDES := include
 
 ARCH     := -mthumb -mthumb-interwork
-CFLAGS   := -g -Wall -O2 -march=armv5te -mtune=arm946e-s $(ARCH) -DARM9
-LDFLAGS  := -specs=ds_arm9.specs -g $(ARCH) -Wl,-Map,$(TARGET).map
+CFLAGS   := -g -Wall -O2 -march=armv5te -mtune=arm946e-s $(ARCH) -DARM9 -I$(DEVKITPRO)/libnds/include
+LDFLAGS  := -specs=ds_arm9.specs -g $(ARCH) -Wl,-Map,$(TARGET).map -L$(DEVKITPRO)/libnds/lib
 LIBS     := -lnds9
 
 include $(DEVKITARM)/ds_rules
